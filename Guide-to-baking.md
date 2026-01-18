@@ -1,6 +1,5 @@
 CompositeMaterial comes with its own baking tool. Here's a guide and some tips on how to use it.
 
-
 # Points that require attention
 
 ## 1. Meshes may only have 1 CompositeMaterial on them.
