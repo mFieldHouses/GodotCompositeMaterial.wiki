@@ -9,4 +9,4 @@ The baking tool only accounts for a single surface with CompositeMaterial per me
 
 ## 2. CompositeMaterials always should be the first material on a mesh in order for them to be baked.
 
-For example, in Blender, this means the material which will be replaced your CompositeMaterial must be the highest element in the list of materials for an object.
+For example, in Blender, this means the material which will be replaced with your CompositeMaterial must be the highest element in the list of materials for an object.
