@@ -1,3 +1,6 @@
+
+!! The baker is currently out of order.
+
 CompositeMaterial comes with its own baking tool. Here's a guide and some tips on how to use it.
 
 # Points that require attention
