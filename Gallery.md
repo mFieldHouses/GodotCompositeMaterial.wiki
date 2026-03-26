@@ -1,0 +1,20 @@
+## 1. Power Armor Helmet
+
+Small test with metallic materials and dust in wind-occluded areas using vertex colors. The model used was made by [Cryostatic on Sketchfab](https://sketchfab.com/Cryostatic).
+
+<div align="center">
+<img height="400" alt="Screenshot from 2026-03-25 21-38-43" src="https://github.com/user-attachments/assets/373c838d-b73d-436b-870f-b0df4e549b17" />
+<img height="400" alt="Screenshot from 2026-03-25 21-45-28" src="https://github.com/user-attachments/assets/bc18fa94-e62d-4532-851d-a1e7c0710a21" />
+<img height="400" src="https://github.com/user-attachments/assets/5450ca29-6d5d-4c35-bb9e-db43eb993a76">
+</div>
+
+## 2. Tiles
+
+Material inspired by tiles in my own kitchen.
+
+<div align="center">
+<img height="400" alt="Screenshot from 2026-03-26 14-36-44" src="https://github.com/user-attachments/assets/c9ae6796-4482-4424-86b1-6152f01bfb5b" />
+<img src="https://github.com/user-attachments/assets/699820c8-4147-4c69-8209-e4a1dc2e4a49">
+<img src="https://github.com/user-attachments/assets/8c64ef17-0c00-43da-b3a6-49d9555bfa0f">
+</div>
+
