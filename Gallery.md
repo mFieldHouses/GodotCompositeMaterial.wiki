@@ -11,7 +11,7 @@ Small test with metallic materials and dust in wind-occluded areas using vertex 
 
 ## 2. Tiles
 
-Material inspired by tiles in my own kitchen.
+Material inspired by tiles in my own kitchen. Also supports EffectShapes, as visible in the last GIF.
 
 <div align="center">
 <img height="400" alt="Screenshot from 2026-03-26 14-36-44" src="https://github.com/user-attachments/assets/c9ae6796-4482-4424-86b1-6152f01bfb5b" />
