@@ -6,6 +6,7 @@ Small test with metallic materials and dust in wind-occluded areas using vertex 
 <img height="400" alt="Screenshot from 2026-03-25 21-38-43" src="https://github.com/user-attachments/assets/373c838d-b73d-436b-870f-b0df4e549b17" />
 <img height="400" alt="Screenshot from 2026-03-25 21-45-28" src="https://github.com/user-attachments/assets/bc18fa94-e62d-4532-851d-a1e7c0710a21" />
 <img height="400" src="https://github.com/user-attachments/assets/5450ca29-6d5d-4c35-bb9e-db43eb993a76">
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/a683ed87-efea-4786-bfc9-aca8aa1f6fca" />
 </div>
 
 ## 2. Tiles
