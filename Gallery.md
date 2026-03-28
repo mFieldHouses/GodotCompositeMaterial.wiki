@@ -19,3 +19,12 @@ Material inspired by tiles in my own kitchen. Also supports EffectShapes, as vis
 <img src="https://github.com/user-attachments/assets/8c64ef17-0c00-43da-b3a6-49d9555bfa0f">
 </div>
 
+## 3. Asphalt
+
+Cracked asphalt material.
+
+<div align="center">
+<img height="400" alt="Screenshot from 2026-03-28 16-16-27" src="https://github.com/user-attachments/assets/3f674c0a-ff8d-4e9b-af89-4bd86c7a836e" />
+<img height="400" alt="Screenshot from 2026-03-28 12-39-35" src="https://github.com/user-attachments/assets/4c681267-3b09-4395-aa46-cfa6355d7a63" />
+<img height="400" src="https://github.com/user-attachments/assets/8a95f1e4-3125-4092-ab12-7d2310291e87">
+</div>
