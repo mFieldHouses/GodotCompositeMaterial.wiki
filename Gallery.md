@@ -17,6 +17,7 @@ Material inspired by tiles in my own kitchen. Also supports EffectShapes, as vis
 <img height="400" alt="Screenshot from 2026-03-26 14-36-44" src="https://github.com/user-attachments/assets/c9ae6796-4482-4424-86b1-6152f01bfb5b" />
 <img src="https://github.com/user-attachments/assets/699820c8-4147-4c69-8209-e4a1dc2e4a49">
 <img src="https://github.com/user-attachments/assets/8c64ef17-0c00-43da-b3a6-49d9555bfa0f">
+<img width="1347" height="801" alt="image" src="https://github.com/user-attachments/assets/6582749e-0859-4bf9-84b9-60b64f5530ff" />
 </div>
 
 ## 3. Asphalt
