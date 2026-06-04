@@ -29,3 +29,16 @@ Cracked asphalt material.
 <img height="400" alt="Screenshot from 2026-03-28 12-39-35" src="https://github.com/user-attachments/assets/4c681267-3b09-4395-aa46-cfa6355d7a63" />
 <img height="400" src="https://github.com/user-attachments/assets/8a95f1e4-3125-4092-ab12-7d2310291e87">
 </div>
+
+## 4. Mossy terracotta
+
+Baked clay/terracotta material with moss/algae growth
+
+
+<div align="center">
+<img height="400" alt="Screenshot from 2026-06-04 21-34-47" src="https://github.com/user-attachments/assets/9b428bc1-7720-449b-a613-855a022dbbdb" />
+<img height="400" alt="Screenshot from 2026-06-04 19-54-13" src="https://github.com/user-attachments/assets/dbf21ab4-d2d2-4227-8481-64ccd1605aba" />
+<img height="400" alt="Screenshot from 2026-06-04 19-22-36" src="https://github.com/user-attachments/assets/8947f1dd-ac47-4396-8251-1a21c84d0c00" />
+<img height="400" alt="clay2" src="https://github.com/user-attachments/assets/9cf4d65d-82ce-4e13-9a39-3c71db282399" />
+<img height="400" alt="clay" src="https://github.com/user-attachments/assets/21b3980c-3a79-4436-a141-4f052b3bc552" />
+</div>
